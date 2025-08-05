@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39732a5275ebc9b45962527d736584f7, type: 3}
+  m_Name: MapVisualConfig
+  m_EditorClassIdentifier: 
+  nodeVisuals:
+  - {fileID: 11400000, guid: 9cee9094033582b44a01d845ad0384df, type: 2}
+  - {fileID: 11400000, guid: 8beada7cce244e143abe9844aa7644b4, type: 2}
+  - {fileID: 11400000, guid: b70d814d093d5a14bb4041ef61883224, type: 2}
+  - {fileID: 11400000, guid: a61416c0f9a114c4f860ed7c3cdbe42c, type: 2}
+  - {fileID: 11400000, guid: 2f821292e5df91c49a675ec0bbc5529d, type: 2}
+  - {fileID: 11400000, guid: 1179280f51464924da8b2f4d8462af01, type: 2}

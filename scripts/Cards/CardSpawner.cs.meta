@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 430aa7337d7c85f4cae8407b8f78cfa8
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - cardPrefab: {fileID: 488503355375583107, guid: 9242a89c385bed942b147032d12ba690,
+      type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
